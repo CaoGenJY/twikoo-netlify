@@ -1,0 +1,7 @@
+{
+  "name": "twikoo-netlify",
+  "private": true,
+  "dependencies": {
+    "twikoo": "^1.6.10"
+  }
+}
